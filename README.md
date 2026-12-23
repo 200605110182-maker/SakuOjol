@@ -28,4 +28,4 @@
 - **Muhammad Fathoni Ariyadi (200605110182)** — Dikerjakan secara mandiri: perancangan wireframe/UI, implementasi Jetpack Compose & Material 3, navigasi 4 layar, arsitektur `ViewModel`/`StateFlow`, penyimpanan lokal, unit testing, build APK, pengelolaan repository GitHub, dan dokumentasi.
 
 ## Tautan Penting
-- **Folder Google Drive (Laporan, Video Demo, & APK):** https://drive.google.com/drive/folders/1BlPm20f6NjzZtRZYggQ49ZS_WchWWkdb?usp=sharing
+- **Folder Google Drive (Laporan, Video Demo, & APK):** https://drive.google.com/drive/folders/1NZXEJyXtcTXrKFqh4CFw14eVlRPi6ZeG?usp=sharing
